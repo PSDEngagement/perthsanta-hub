@@ -203,8 +203,8 @@
   "share": 1000000,
   "shareDone": false,
   "generators": [
-    { "name": "Generator 1", "url": "https://psstar26.lovable.app/" },
-    { "name": "Generator 2", "url": "" }
+    { "name": "Generator 1", "url": "https://screenshot-to-pixel-studio-51.lovable.app/" },
+    { "name": "Generator 2", "url": "https://psstar26.lovable.app/" }
   ]
 },
     {
