@@ -756,6 +756,20 @@
             ]
           },
           {
+            "date": "09 Dec",
+            "title": "OPPO WATCH5 TH",
+            "note": "06:00 PM (UTC+7)",
+            "location": "TBA",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["DOMIIA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
             "date": "10 Dec",
             "title": "LOTUS WITH PERTHSANTA",
             "note": "TBA",
@@ -847,6 +861,22 @@
             "hastag": "TBA",
             "keyword": "TBA",
             "for": ["SANTA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          }
+        ]
+      },
+      {
+            "date": "31 Dec",
+            "title": "COUNTDOWN PARTY 2027",
+            "note": "TBA",
+            "location": "SIAM SQUARE",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["PERTH", "SANTA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
               { "name": "GEN 2", "url": "" },
