@@ -196,12 +196,12 @@
   "title": "PerthSanta Starlympics 2026",
   "postUrl": "https://www.instagram.com/perthppe/p/DgT9516o1Cv/",
   "image": "images/PSStar27.png",
-  "like": 200000,
-  "likeDone": false,
+  "like": 250000,
+  "likeDone": true,
   "comment": 10000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://screenshot-to-pixel-studio-51.lovable.app/" },
     { "name": "Generator 2", "url": "https://psstar26.lovable.app/" }
@@ -309,7 +309,7 @@
   "comment": 15000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://monochrome-comment-studio.lovable.app/" },
     { "name": "Generator 2", "url": "" }
