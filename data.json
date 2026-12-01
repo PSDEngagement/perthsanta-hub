@@ -713,33 +713,63 @@
       {
         "month": "December 2026",
         "items": [
-       {
-          "date": "04 Dec",
-          "title": "MEDIHEAL PINK HOLIDAY",
-          "note": "06:30 PM (UTC+7)",
-          "location": "SIAM SQUARE BLOCK I",
-          "hastag": "MEDIHEALxPerthSanta",
-          "keyword": "TBA",
-          "for": ["PERTH", "SANTA"],
-          "generators": [
-            { "name": "GEN 1", "url": "" },
-            { "name": "GEN 2", "url": "" },
-            { "name": "GEN 3", "url": "" }
-           ]
-          },
-          {
-           "date": "06 Dec",
-           "title": "THE MALL LIFESTORE POP CUTIES",
-           "note": "06:00 PM (UTC+7)",
-           "location": "DINING GARDEN ชั้น 5, The Mall Lifestore Ngamwongwan",
-           "hastag": "TBA",
-           "keyword": "TBA",
-           "for": ["DOMIIA"],
+         {
+           "date": "02 Dec",
+           "title": "SCARLET HEART ULLAVEE",
+           "note": "08:30 PM (UTC+7)",
+           "startTrend": "08:30 PM (UTC+7)",
+           "location": "ONE D",
+           "hastag": "ScarletHeartUllaveeEP9",
+           "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+           "for": ["PERTH"],
            "generators": [
              { "name": "GEN 1", "url": "" },
              { "name": "GEN 2", "url": "" },
              { "name": "GEN 3", "url": "" }
            ]
+          },
+          { 
+            "date": "03 Dec",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP10",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "04 Dec",
+            "title": "MEDIHEAL PINK HOLIDAY",
+            "note": "06:30 PM (UTC+7)",
+            "location": "SIAM SQUARE BLOCK I",
+            "hastag": "MEDIHEALxPerthSanta",
+            "keyword": "TBA",
+            "for": ["PERTH", "SANTA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "06 Dec",
+            "title": "THE MALL LIFESTORE POP CUTIES",
+            "note": "06:00 PM (UTC+7)",
+            "location": "DINING GARDEN ชั้น 5, The Mall Lifestore Ngamwongwan",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["DOMIIA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
           },
           {
             "date": "07 Dec",
@@ -769,6 +799,21 @@
               { "name": "GEN 3", "url": "" }
             ]
           },
+          { 
+            "date": "09 Dec",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP11",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
+            ]
+          },
           {
             "date": "10 Dec",
             "title": "LOTUS WITH PERTHSANTA",
@@ -781,6 +826,21 @@
               { "name": "GEN 1", "url": "" },
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
+            ]
+          },
+          { 
+            "date": "10 Dec",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP12",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
             ]
           },
           {
@@ -797,8 +857,38 @@
               { "name": "GEN 3", "url": "" }
             ]
           },
+          { 
+            "date": "16 Dec",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP13",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
+            ]
+          },
+          { 
+            "date": "17 Dec",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP14",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
+            ]
+          },
           {
-            "date": "18-19-20 Dec",
+            "date": "18 Dec",
             "title": "JASP.ER TEMPTATION CONCERT ",
             "note": "TBA",
             "location": "IMPACT ARENA, MUANG THONG THANI",
@@ -809,6 +899,64 @@
               { "name": "GEN 1", "url": "" },
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "19 Dec",
+            "title": "JASP.ER TEMPTATION CONCERT ",
+            "note": "TBA",
+            "location": "IMPACT ARENA, MUANG THONG THANI",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["SANTA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "20 Dec",
+            "title": "JASP.ER TEMPTATION CONCERT ",
+            "note": "TBA",
+            "location": "IMPACT ARENA, MUANG THONG THANI",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["SANTA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          { 
+            "date": "23 Dec",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP15",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
+            ]
+          },
+          { 
+            "date": "24 Dec",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP16",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
             ]
           },
           {
@@ -886,19 +1034,49 @@
       {
         "month": "January 2027",
         "items": [
-        {
-           "date": "12 Jan",
-           "title": "🎉 HAPPY BIRTHDAY DOMIIA 🎉",
-           "note": "TBA",
-           "location": "🎂 ALL SOCIAL MEDIA PLATFORM 🎂",
-           "hastag": "TBA",
-           "keyword": "TBA",
-           "for": ["DOMIIA"],
-           "highlight": true,
-           "generators": [
+          { 
+            "date": "06 Jan",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP17",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
              { "name": "GEN 1", "url": "" },
              { "name": "GEN 2", "url": "" },
              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          { 
+            "date": "07 Jan",
+            "title": "SCARLET HEART ULLAVEE",
+            "note": "08:30 PM (UTC+7)",
+            "startTrend": "08:30 PM (UTC+7)",
+            "location": "ONE D",
+            "hastag": "ScarletHeartUllaveeEP18",
+            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
+            "for": ["PERTH"],
+            "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "12 Jan",
+            "title": "🎉 HAPPY BIRTHDAY DOMIIA 🎉",
+            "note": "TBA",
+            "location": "🎂 ALL SOCIAL MEDIA PLATFORM 🎂",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["DOMIIA"],
+            "highlight": true,
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
             ]
           },   
           {
