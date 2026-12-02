@@ -1060,7 +1060,22 @@
              { "name": "GEN 2", "url": "" },
              { "name": "GEN 3", "url": "" }
             ]
-          }
+          },
+          {
+            "date": "20 Mar",
+            "title": "🎉 HAPPY BIRTHDAY PERTH 🎉",
+            "note": "TBA",
+            "location": "🎂 ALL SOCIAL MEDIA PLATFORM 🎂",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["PERTH"],
+            "highlight": true,
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          }  
         ]
       }
     ],
