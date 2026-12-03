@@ -756,6 +756,20 @@
             ]
           },
           {
+            "date": "11 Dec",
+            "title": "V CARE EXCLUSIVE LIVE WITH PERTH",
+            "note": "TBA",
+            "location": "TIKTOK: MOONGSHOP",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["PERTH"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
             "date": "13 Dec",
             "title": "INFINITY MEDICAL CLINIC SPECIAL GUESTS",
             "note": "05:00 PM (UTC+7)",
@@ -797,6 +811,20 @@
              { "name": "GEN 1", "url": "" },
              { "name": "GEN 2", "url": "" },
              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "18 Dec",
+            "title": "APEC BEAUTY CLINIC",
+            "note": "TBA",
+            "location": "FUTURE PARK RANGSIT",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["PERTH"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
             ]
           },
           {
