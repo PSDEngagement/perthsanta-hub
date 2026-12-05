@@ -189,6 +189,24 @@
     ]
   },
   "instagram": [
+    {
+  "id": "DgktBHlI-rm",
+  "date": "2026-12-05 ♡ 23:25 BKK",
+  "handle": "@perthppe",
+  "title": "Perth x WE Concert",
+  "postUrl": "https://www.instagram.com/p/DgktBHlI-rm/",
+  "image": "images/PerthWE.PNG",
+  "like": 200000,
+  "likeDone": false,
+  "comment": 10000,
+  "commentDone": false,
+  "share": 1000000,
+  "shareDone": false,
+  "generators": [
+    { "name": "Generator 1", "url": "https://encore-comment-studio.lovable.app/" },
+    { "name": "Generator 2", "url": "" }
+  ]
+},
 {
   "id": "DghE0SshiyC",
   "date": "2026-12-04 ♡ 13:37 BKK",
