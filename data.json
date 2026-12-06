@@ -679,36 +679,6 @@
       {
         "month": "December 2026",
         "items": [
-         {
-           "date": "02 Dec",
-           "title": "SCARLET HEART ULLAVEE",
-           "note": "08:30 PM (UTC+7)",
-           "startTrend": "08:30 PM (UTC+7)",
-           "location": "ONE D",
-           "hastag": "ScarletHeartUllaveeEP9",
-           "keyword": "PERTH KONGTAI ONCE ULLAVEE",
-           "for": ["PERTH"],
-           "generators": [
-             { "name": "GEN 1", "url": "" },
-             { "name": "GEN 2", "url": "" },
-             { "name": "GEN 3", "url": "" }
-           ]
-          },
-          { 
-            "date": "03 Dec",
-            "title": "SCARLET HEART ULLAVEE",
-            "note": "08:30 PM (UTC+7)",
-            "startTrend": "08:30 PM (UTC+7)",
-            "location": "ONE D",
-            "hastag": "ScarletHeartUllaveeEP10",
-            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
-            "for": ["PERTH"],
-            "generators": [
-             { "name": "GEN 1", "url": "" },
-             { "name": "GEN 2", "url": "" },
-             { "name": "GEN 3", "url": "" }
-            ]
-          },
           {
             "date": "04 Dec",
             "title": "MEDIHEAL PINK HOLIDAY",
@@ -728,8 +698,8 @@
             "title": "THE MALL LIFESTORE POP CUTIES",
             "note": "06:00 PM (UTC+7)",
             "location": "DINING GARDEN ชั้น 5, The Mall Lifestore Ngamwongwan",
-            "hastag": "TBA",
-            "keyword": "TBA",
+            "hastag": "DOMIIA AT THE MALL POP CUTIES",
+            "keyword": "TheMallNgamwongwanXDOMIIA",
             "for": ["DOMIIA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
