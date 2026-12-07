@@ -196,12 +196,12 @@
   "title": "Perth x WE Concert",
   "postUrl": "https://www.instagram.com/p/DgktBHlI-rm/",
   "image": "images/PerthWE.PNG",
-  "like": 200000,
-  "likeDone": false,
+  "like": 250000,
+  "likeDone": true,
   "comment": 10000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://encore-comment-studio.lovable.app/" },
     { "name": "Generator 2", "url": "" }
@@ -219,7 +219,7 @@
   "comment": 10000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://perth-coolcat-comment-carousel.lovable.app/" },
     { "name": "Generator 2", "url": "https://psdxtrend.github.io/x-comment-generator/perth-coolcat.html" }
@@ -236,8 +236,8 @@
   "likeDone": false,
   "comment": 10000,
   "commentDone": false,
-  "share": 1000000,
-  "shareDone": false,
+  "share": 2000000,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://screenshot-comment-compass.lovable.app/" },
     { "name": "Generator 2", "url": "https://psdxtrend.github.io/x-comment-generator/santa-felix.html" }
