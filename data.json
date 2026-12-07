@@ -854,7 +854,7 @@
           {
             "date": "18 Dec",
             "title": "APEC BEAUTY CLINIC",
-            "note": "TBA",
+            "note": "06:00 PM (UTC+7)",
             "location": "FUTURE PARK RANGSIT",
             "hastag": "TBA",
             "keyword": "TBA",
@@ -939,6 +939,20 @@
           },
           {
             "date": "26 Dec",
+            "title": "SF SCREENING AVENGERS DOOMSDAY",
+            "note": "05:30 PM (UTC+7)",
+            "location": "SF WORLD CINEMA",
+            "hastag": ["TBA"],
+            "keyword": "TBA",
+            "for": ["PERTH", "DOMIIA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "26 Dec",
             "title": "FRIENDLY ME THE GLOW VERSE 2026",
             "note": "08:00 PM (UTC+7)",
             "location": "SIAM SQUARE BLOCK I",
@@ -957,6 +971,20 @@
             "note": "TBA",
             "location": "The Mall Lifestore Bangkae",
             "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["SANTA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "29 Dec",
+            "title": "SF SCREENING AVENGERS DOOMSDAY",
+            "note": "05:30 PM (UTC+7)",
+            "location": "SF WORLD CINEMA",
+            "hastag": ["TBA"],
             "keyword": "TBA",
             "for": ["SANTA"],
             "generators": [
