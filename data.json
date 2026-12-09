@@ -836,6 +836,20 @@
              { "name": "GEN 3", "url": "" }
             ]
           },
+          {
+            "date": "17 Dec",
+            "title": "BURBERRY FESTIVE POP-UP",
+            "note": "TBA",
+            "location": "M Floor, Siam Paragon",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["PERTH"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
           { 
             "date": "17 Dec",
             "title": "SCARLET HEART ULLAVEE",
