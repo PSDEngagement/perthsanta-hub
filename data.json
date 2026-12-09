@@ -1098,7 +1098,21 @@
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
             ]
-          },   
+          }, 
+          {
+             "date": "24 Jan",
+             "title": "3CE APATEU EVENT x SANTA",
+             "note": "18:00 PM (UTC+7)",
+             "location": "EDEN ชั้น 1, CENTRALWORLD",
+             "hastag": "TBA",
+             "keyword": "TBA",
+             "for": ["SANTA"],
+             "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
           {
             "date": "30 Jan",
             "title": "BULDAK X PERTH EXCLUSIVE EVENT",
