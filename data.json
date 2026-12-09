@@ -730,7 +730,7 @@
             "keyword": "DOMIIA DDANCE AEROBIC X OPPO",
             "for": ["DOMIIA"],
             "generators": [
-              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 1", "url": "https://psdtrendng.github.io/genDomiiaOPPO/" },
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
             ]
