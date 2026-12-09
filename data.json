@@ -735,6 +735,21 @@
               { "name": "GEN 3", "url": "" }
             ]
           },
+          {
+             "date": "09 Dec",
+             "title": "LOVE OF SIAM THE MUSICAL : THE GALA NIGHT OF LOVE",
+             "note": "06:00 PM (UTC+7)",
+             "startTrend": "06:00 PM (UTC+7)",
+             "location": "Muangthai Rachadalai Theatre, Esplanade Ratchada",
+             "hastag": "รักแห่งสยามTheMusicalGALA",
+             "keyword": "PERTH LOVE OF SIAM GALA",
+             "for": ["PERTH"],
+             "generators": [
+               { "name": "GEN 1", "url": "" },
+               { "name": "GEN 2", "url": "" },
+               { "name": "GEN 3", "url": "" }
+             ]
+          },
           { 
             "date": "09 Dec",
             "title": "SCARLET HEART ULLAVEE",
