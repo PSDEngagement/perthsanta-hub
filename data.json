@@ -750,6 +750,21 @@
                { "name": "GEN 3", "url": "" }
              ]
           },
+          {
+              "date": "09 Dec",
+              "title": "THE INTERVIEW x JASPER",
+              "note": "07:00 PM (UTC+7)",
+              "startTrend": "07:00 PM (UTC+7)",
+              "location": "YouTube: THE STANDARD POP",
+              "hastag": "THEINTERVIEWxJASPER",
+              "keyword": "JASPER SANTAPP THE INTERVIEW",
+              "for": ["SANTA"],
+              "generators": [
+                { "name": "GEN 1", "url": "" },
+                { "name": "GEN 2", "url": "" },
+                { "name": "GEN 3", "url": "" }
+              ]
+          },
           { 
             "date": "09 Dec",
             "title": "SCARLET HEART ULLAVEE",
