@@ -765,10 +765,10 @@
           {
             "date": "10 Dec",
             "title": "LOTUS WITH PERTHSANTA",
-            "note": "TBA",
-            "location": "TBA",
-            "hastag": "TBA",
-            "keyword": "TBA",
+            "note": "01:00 PM (UTC+7)",
+            "location": "PRIVATE EVENT",
+            "hastag": "#LotussAppXPerthSanta",
+            "keyword": "PERTHSANTA LOTUSS SHOP",
             "for": ["PERTH", "SANTA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
