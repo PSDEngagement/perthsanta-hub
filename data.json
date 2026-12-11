@@ -796,8 +796,8 @@
             "title": "V CARE EXCLUSIVE LIVE WITH PERTH",
             "note": "08:00 PM (UTC+7)",
             "location": "TIKTOK: MOONGSHOP",
-            "hastag": "A PERTHFECT MOMENT OF CARE",
-            "keyword": "#VcareXPerth",
+            "hastag": "#VcareXPerth",
+            "keyword": "A PERTHFECT MOMENT OF CARE",
             "for": ["PERTH"],
             "generators": [
               { "name": "GEN 1", "url": "" },
