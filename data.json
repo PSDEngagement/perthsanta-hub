@@ -189,6 +189,42 @@
     ]
   },
   "instagram": [
+    {
+  "id": "DgzqTHmo_Wh",
+  "date": "2026-12-11 ♡ 18:50 BKK",
+  "handle": "@perthppe",
+  "title": "PerthSanta x Mediheal",
+  "postUrl": "https://https://www.instagram.com/p/DgzqTHmo_Wh/",
+  "image": "images/PSxMediheal1.jpg",
+  "like": 200000,
+  "likeDone": false,
+  "comment": 10000,
+  "commentDone": false,
+  "share": 1000000,
+  "shareDone": false,
+  "generators": [
+    { "name": "Generator 1", "url": "https://pixel-perfect-replay-02985.lovable.app/" },
+    { "name": "Generator 2", "url": "" }
+  ]
+},
+    {
+  "id": "DgzjLdyEY3K",
+  "date": "2026-12-11 ♡ 17:47 BKK",
+  "handle": "@santa.pp",
+  "title": "PerthSanta x Mediheal",
+  "postUrl": "https://https://www.instagram.com/p/DgzjLdyEY3K/",
+  "image": "images/PSxMediheal2.jpg",
+  "like": 200000,
+  "likeDone": false,
+  "comment": 10000,
+  "commentDone": false,
+  "share": 2000000,
+  "shareDone": false,
+  "generators": [
+    { "name": "Generator 1", "url": "https://pixel-perfect-replay-02985.lovable.app/" },
+    { "name": "Generator 2", "url": "" }
+  ]
+}, 
 {
   "id": "DghE0SshiyC",
   "date": "2026-12-04 ♡ 13:37 BKK",
