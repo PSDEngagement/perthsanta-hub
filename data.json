@@ -716,107 +716,6 @@
         "month": "December 2026",
         "items": [
           {
-            "date": "04 Dec",
-            "title": "MEDIHEAL PINK HOLIDAY",
-            "note": "06:30 PM (UTC+7)",
-            "location": "SIAM SQUARE BLOCK I",
-            "hastag": "MEDIHEALxPerthSanta",
-            "keyword": "PERTHSANTA PINK HOLIDAY LIVE",
-            "for": ["PERTH", "SANTA"],
-            "generators": [
-              { "name": "GEN 1", "url": "https://psdxtrend.github.io/x-comment-generator/mediheal-pinkholiday-ps.html" },
-              { "name": "GEN 2", "url": "https://psxmedihealpink.lovable.app/" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-            "date": "06 Dec",
-            "title": "THE MALL LIFESTORE POP CUTIES",
-            "note": "06:00 PM (UTC+7)",
-            "location": "DINING GARDEN ชั้น 5, The Mall Lifestore Ngamwongwan",
-            "hastag": "TheMallNgamwongwanXDOMIIA",
-            "keyword": "DOMIIA AT THE MALL POP CUTIES",
-            "for": ["DOMIIA"],
-            "generators": [
-              { "name": "GEN 1", "url": "" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-            "date": "07 Dec",
-            "title": "GULP SLURPEE X FANTA",
-            "note": "05:00 PM - 06:00 PM (UTC+7)",
-            "location": "EDEN, 1ST FLOOR, CENTRALWORLD",
-            "hastag": "GulpSlurpeeXPerth",
-            "keyword": "PERTH DOMIIA FANTA FUNINFULL",
-            "for": ["PERTH", "DOMIIA"],
-            "generators": [
-              { "name": "GEN 1", "url": "https://psdtrendng.github.io/genPerthDomiia/" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-            "date": "09 Dec",
-            "title": "LET'S ULTRABURN WITH PINGU",
-            "note": "05:30 PM (UTC+7)",
-            "location": "MAIN AMPHITHEATRE",
-            "hastag": "OPPOWatch5THxDOMIIA",
-            "keyword": "DOMIIA DDANCE AEROBIC X OPPO",
-            "for": ["DOMIIA"],
-            "generators": [
-              { "name": "GEN 1", "url": "https://psdtrendng.github.io/genDomiiaOPPO/" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-             "date": "09 Dec",
-             "title": "LOVE OF SIAM THE MUSICAL : THE GALA NIGHT OF LOVE",
-             "note": "06:00 PM (UTC+7)",
-             "startTrend": "06:00 PM (UTC+7)",
-             "location": "Muangthai Rachadalai Theatre, Esplanade Ratchada",
-             "hastag": "รักแห่งสยามTheMusicalGALA",
-             "keyword": "PERTH LOVE OF SIAM GALA",
-             "for": ["PERTH"],
-             "generators": [
-               { "name": "GEN 1", "url": "" },
-               { "name": "GEN 2", "url": "" },
-               { "name": "GEN 3", "url": "" }
-             ]
-          },
-          {
-              "date": "09 Dec",
-              "title": "THE INTERVIEW x JASPER",
-              "note": "07:00 PM (UTC+7)",
-              "startTrend": "07:00 PM (UTC+7)",
-              "location": "YouTube: THE STANDARD POP",
-              "hastag": "THEINTERVIEWxJASPER",
-              "keyword": "TBA",
-              "for": ["SANTA"],
-              "generators": [
-                { "name": "GEN 1", "url": "" },
-                { "name": "GEN 2", "url": "" },
-                { "name": "GEN 3", "url": "" }
-              ]
-          },
-          { 
-            "date": "09 Dec",
-            "title": "SCARLET HEART ULLAVEE",
-            "note": "08:30 PM (UTC+7)",
-            "startTrend": "08:30 PM (UTC+7)",
-            "location": "ONE D",
-            "hastag": "ScarletHeartUllaveeEP11",
-            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
-            "for": ["PERTH"],
-            "generators": [
-             { "name": "GEN 1", "url": "" },
-             { "name": "GEN 2", "url": "" },
-             { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
             "date": "10 Dec",
             "title": "LOTUS WITH PERTHSANTA",
             "note": "01:00 PM (UTC+7)",
@@ -885,6 +784,21 @@
               { "name": "GEN 1", "url": "" },
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+             "date": "14 Dec",
+             "title": "WAIT. DOMIIA JUST SPOKE?!",
+             "note": "08:30 AM (UTC+7)",
+             "startTrend": "08:30 AM (UTC+7)",
+             "location": "SOCIAL MÈIA PLATFORM",
+             "hastag": "โดเมียร์หนุ่มร็อคเท้าไฟก็มาดิครัฟ",
+             "keyword": "DOMIIA SAYS LIFEISFREE",
+             "for": ["DOMIIA"],
+             "generators": [
+               { "name": "GEN 1", "url": "" },
+               { "name": "GEN 2", "url": "" },
+               { "name": "GEN 3", "url": "" }
             ]
           },
           { 
