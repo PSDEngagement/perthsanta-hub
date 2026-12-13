@@ -236,8 +236,8 @@
   "likeDone": false,
   "comment": 10000,
   "commentDone": false,
-  "share": 2000000,
-  "shareDone": false,
+  "share": 1000000,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://pixel-perfect-replay-02985.lovable.app/" },
     { "name": "Generator 2", "url": "" }
