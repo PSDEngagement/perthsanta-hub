@@ -807,11 +807,11 @@
           },
           {
              "date": "16 Dec",
-             "title": "JASP.ER CONCERT | LIVE TOUR",
+             "title": "JASP.ER TEMPTATION CONCERT | LIVE TOUR",
              "note": "12:00 PM (UTC+7)",
              "location": "INSTAGRAM : JASP.ER.OFFICIAL",
-             "hastag": "TBA",
-             "keyword": "TBA",
+             "hastag": "JASPERConcertLIVE",
+             "keyword": "JASPER FLAREY LIVE CON",
              "for": ["SANTA"],
              "generators": [
                { "name": "GEN 1", "url": "" },
