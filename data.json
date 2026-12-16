@@ -198,11 +198,11 @@
   "postUrl": "https://www.instagram.com/p/Dg4cvjWo_Fr/",
   "image": "images/perthchill.jpg",
   "like": 200000,
-  "likeDone": false,
+  "likeDone": true,
   "comment": 10000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://perth-chiangmai-comment-compass.lovable.app" },
     { "name": "Generator 2", "url": "" }
