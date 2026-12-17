@@ -797,8 +797,8 @@
             "note": "08:00 PM (UTC+7)",
             "startTrend": "08:00 PM (UTC+7)",
             "location": "YOUTUBE : GMMTV RECORDS",
-            "hastag": "SayMerryXmasHNYmv",
-            "keyword": ["DOMIIA FIRST SAY N SONG", "DOMIIA"],
+            "hastag": ["SayMerryXmasHNYmv", "DOMIIA"],
+            "keyword": "DOMIIA FIRST SAY N SONG",
             "for": ["DOMIIA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
