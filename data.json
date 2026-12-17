@@ -735,63 +735,6 @@
         "month": "December 2026",
         "items": [
           {
-            "date": "12 Dec",
-            "title": "MAYBELINE SHOPEE WITH PERTH",
-            "note": "12:00 PM (UTC+7)",
-            "location": "SHOPEE LIVE: MAYBELINE",
-            "hastag": "PerthxMaybelline",
-            "keyword": "MAYBELLINE TANGHULU PERTH",
-            "for": ["PERTH"],
-            "generators": [
-              { "name": "GEN 1", "url": "https://psdtrendng.github.io/genPerthMaybelline/" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-            "date": "13 Dec",
-            "title": "INFINITY MEDICAL CLINIC SPECIAL GUESTS",
-            "note": "05:00 PM (UTC+7)",
-            "location": "CENTRAL CHIANGRAI ACTIVITY AREA, 1ST FLOOR",
-            "hastag": "#InfinityMedicalClinicxPerth",
-            "keyword": "PERTH LOVE HARMONY INFINITY",
-            "for": ["PERTH"],
-            "generators": [
-              { "name": "GEN 1", "url": "https://psdtrendng.github.io/genPerthInfinityMedical/" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-             "date": "14 Dec",
-             "title": "WAIT. DOMIIA JUST SPOKE?!",
-             "note": "08:30 AM (UTC+7)",
-             "startTrend": "08:30 AM (UTC+7)",
-             "location": "SOCIAL MEDIA PLATFORM",
-             "hastag": "โดเมียร์หนุ่มร็อคเท้าไฟก็มาดิครัฟ",
-             "keyword": "DOMIIA SAYS LIFEISFREE",
-             "for": ["DOMIIA"],
-             "generators": [
-               { "name": "GEN 1", "url": "" },
-               { "name": "GEN 2", "url": "" },
-               { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-             "date": "14 Dec",
-             "title": "BRAND'S WELLNESS x PERTH",
-             "note": "08:00 PM (UTC+7)",
-             "location": "SHOPEE LIVE",
-             "hastag": "#PerthxBRANDSWellness",
-             "keyword": "PERTH TOP SECRET X BRANDS",
-             "for": ["PERTH"],
-             "generators": [
-               { "name": "GEN 1", "url": "https://psdtrendng.github.io/genPerthWellness/" },
-               { "name": "GEN 2", "url": "" },
-               { "name": "GEN 3", "url": "" }
-             ]
-          },
-          {
              "date": "15 Dec",
              "title": "YER SIR - JASP.ER MV",
              "note": "07:00 PM (UTC+7)",
@@ -844,6 +787,21 @@
             "for": ["PERTH"],
             "generators": [
               { "name": "GEN 1", "url": "https://psdtrendng.github.io/genPerthBurberry/" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "17 Dec",
+            "title": "Say Merry Xmas & Happy New Year MV",
+            "note": "08:00 PM (UTC+7)",
+            "startTrend": "08:00 PM (UTC+7)",
+            "location": "YOUTUBE : GMMTV RECORDS",
+            "hastag": "SayMerryXmasHNYmv",
+            "keyword": "DOMIIA FIRST SAY N SONG",
+            "for": ["DOMIIA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
             ]
