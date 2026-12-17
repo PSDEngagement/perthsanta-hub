@@ -838,10 +838,11 @@
           {
             "date": "18 Dec",
             "title": "JASP.ER TEMPTATION CONCERT ",
-            "note": "TBA",
+            "note": "10:00 AM (UTC+7)",
+            "startTrend": "10:00 AM (UTC+7)",
             "location": "IMPACT ARENA, MUANG THONG THANI",
-            "hastag": "TBA",
-            "keyword": "TBA",
+            "hastag": "JASPERCONCERTD1",
+            "keyword": "JASPER 1ST INTO TEMPTATION",
             "for": ["SANTA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
@@ -852,10 +853,11 @@
           {
             "date": "19 Dec",
             "title": "JASP.ER TEMPTATION CONCERT ",
-            "note": "TBA",
+            "note": "10:00 AM (UTC+7)",
+            "startTrend": "10:00 AM (UTC+7)",
             "location": "IMPACT ARENA, MUANG THONG THANI",
-            "hastag": "TBA",
-            "keyword": "TBA",
+            "hastag": "JASPERCONCERTD2",
+            "keyword": "JASPER SHINE 2GETHER",
             "for": ["SANTA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
@@ -866,10 +868,11 @@
           {
             "date": "20 Dec",
             "title": "JASP.ER TEMPTATION CONCERT ",
-            "note": "TBA",
+            "note": "10:00 AM (UTC+7)",
+            "startTrend": "10:00 AM (UTC+7)",
             "location": "IMPACT ARENA, MUANG THONG THANI",
-            "hastag": "TBA",
-            "keyword": "TBA",
+            "hastag": "JASPERCONCERTD3",
+            "keyword": "JASPER ULTIMATE ONEDREAM",
             "for": ["SANTA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
