@@ -190,25 +190,7 @@
     ]
   },
   "instagram": [
-    {
-  "id": "Dg4cvjWo_Fr",
-  "date": "2026-12-13 ♡ 15:27 BKK",
-  "handle": "@perthppe",
-  "title": "Perth 🖤",
-  "postUrl": "https://www.instagram.com/p/Dg4cvjWo_Fr/",
-  "image": "images/perthchill.jpg",
-  "like": 200000,
-  "likeDone": true,
-  "comment": 10000,
-  "commentDone": true,
-  "share": 1000000,
-  "shareDone": true,
-  "generators": [
-    { "name": "Generator 1", "url": "https://perth-chiangmai-comment-compass.lovable.app" },
-    { "name": "Generator 2", "url": "" }
-  ]
-},
-    {
+       {
   "id": "Dg2CFkZo6h1",
   "date": "2026-12-12 ♡ 16:56 BKK",
   "handle": "@perthppe",
@@ -218,7 +200,7 @@
   "like": 500000,
   "likeDone": false,
   "comment": 15000,
-  "commentDone": false,
+  "commentDone": true,
   "share": 2000000,
   "shareDone": false,
   "generators": [
