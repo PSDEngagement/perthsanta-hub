@@ -198,7 +198,7 @@
   "postUrl": "https://www.instagram.com/p/DhIaq5RETa_/",
   "image": "images/jasper.jpg",
   "like": 300000,
-  "likeDone": false,
+  "likeDone": true,
   "comment": 10000,
   "commentDone": true,
   "share": 1000000,
