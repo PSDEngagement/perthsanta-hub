@@ -244,25 +244,7 @@
     { "name": "Generator 2", "url": "" }
   ]
 },
-    {
-  "id": "DgKRtmhpZdW",
-  "date": "2026-11-25 ♡ 17:07 BKK",
-  "handle": "@perthppe",
-  "title": "Perth Guitar",
-  "postUrl": "https://www.instagram.com/p/DgKRtmhpZdW/",
-  "image": "images/Perthguitar.jpg",
-  "like": 200000,
-  "likeDone": true,
-  "comment": 10000,
-  "commentDone": false,
-  "share": 1000000,
-  "shareDone": true,
-  "generators": [
-    { "name": "Generator 1", "url": "https://frame-to-function-design.lovable.app/" },
-    { "name": "Generator 2", "url": "" }
-  ]
-},
-    {
+       {
   "id": "DgHtokmOigT",
   "date": "2026-11-24 ♡ 17:14 BKK",
   "handle": "@perthppe",
