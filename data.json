@@ -202,7 +202,7 @@
   "comment": 25000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://screenshot-comment-spark.lovable.app/" },
     { "name": "Generator 2", "url": "" }
