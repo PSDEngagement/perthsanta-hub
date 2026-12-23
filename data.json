@@ -573,80 +573,6 @@
         "month": "December 2026",
         "items": [
           {
-            "date": "TBA",
-            "title": "JASP.ER TEMPTATION CONCERT ",
-            "note": "10:00 AM (UTC+7)",
-            "startTrend": "10:00 AM (UTC+7)",
-            "location": "IMPACT ARENA, MUANG THONG THANI",
-            "hastag": "JASPERCONCERTD1",
-            "keyword": "JASPER 1ST INTO TEMPTATION",
-            "for": ["SANTA"],
-            "generators": [
-              { "name": "GEN 1", "url": "" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-            "date": "18 Dec",
-            "title": "APEC BEAUTY CLINIC",
-            "note": "06:00 PM (UTC+7)",
-            "location": "FUTURE PARK RANGSIT",
-            "hastag": "#APEX31YEARSxPERTH",
-            "keyword": "PERTH WITH APEX THIRTYONE",
-            "for": ["PERTH"],
-            "generators": [
-              { "name": "GEN 1", "url": "" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-            "date": "TBA",
-            "title": "JASP.ER TEMPTATION CONCERT ",
-            "note": "10:00 AM (UTC+7)",
-            "startTrend": "10:00 AM (UTC+7)",
-            "location": "IMPACT ARENA, MUANG THONG THANI",
-            "hastag": "JASPERCONCERTD2",
-            "keyword": "JASPER SHINE 2GETHER",
-            "for": ["SANTA"],
-            "generators": [
-              { "name": "GEN 1", "url": "" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-            "date": "TBA",
-            "title": "JASP.ER TEMPTATION CONCERT ",
-            "note": "10:00 AM (UTC+7)",
-            "startTrend": "10:00 AM (UTC+7)",
-            "location": "IMPACT ARENA, MUANG THONG THANI",
-            "hastag": "JASPERCONCERTD3",
-            "keyword": "JASPER ULTIMATE ONEDREAM",
-            "for": ["SANTA"],
-            "generators": [
-              { "name": "GEN 1", "url": "" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
-            "date": "20 Dec",
-            "title": "ULLAVEE LOVE BEYOND TIME CONCERT - PRESS TOUR",
-            "note": "11:30 AM - 03:00 PM (UTC+7)",
-            "startTrend": "02:45 PM (UTC+7)",
-            "location": "The Standard Pop + Workpoint23 + GMMTV Live",
-            "hastag": "UllaveeConcertLIVED1",
-            "keyword": "PERTH ULLAVEE BEYOND PRESS",
-            "for": ["PERTH"],
-            "generators": [
-              { "name": "GEN 1", "url": "" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
             "date": "21 Dec",
             "title": "PERTH ONE MILLION NOTSORRY",
             "note": "08:30 AM (UTC+7)",
@@ -928,6 +854,55 @@
             "keyword": "TBA",
             "for": ["PERTH"],
             "highlight": true,
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          }  
+        ]
+      },
+        "month": "May 2027",
+        "items": [
+         {
+            "date": "07 May",
+            "title": "JASP.ER TEMPTATION CONCERT ",
+            "note": "10:00 AM (UTC+7)",
+            "startTrend": "10:00 AM (UTC+7)",
+            "location": "IMPACT ARENA, MUANG THONG THANI",
+            "hastag": "JASPERCONCERTD1",
+            "keyword": "JASPER 1ST INTO TEMPTATION",
+            "for": ["SANTA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
+            "date": "08 May",
+            "title": "JASP.ER TEMPTATION CONCERT ",
+            "note": "10:00 AM (UTC+7)",
+            "startTrend": "10:00 AM (UTC+7)",
+            "location": "IMPACT ARENA, MUANG THONG THANI",
+            "hastag": "JASPERCONCERTD3",
+            "keyword": "JASPER ULTIMATE ONEDREAM",
+            "for": ["SANTA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+           {
+            "date": "09 May",
+            "title": "JASP.ER TEMPTATION CONCERT ",
+            "note": "10:00 AM (UTC+7)",
+            "startTrend": "10:00 AM (UTC+7)",
+            "location": "IMPACT ARENA, MUANG THONG THANI",
+            "hastag": "JASPERCONCERTD2",
+            "keyword": "JASPER SHINE 2GETHER",
+            "for": ["SANTA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
               { "name": "GEN 2", "url": "" },
