@@ -202,7 +202,7 @@
   "comment": 10000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": true,
+  "shareDone": false,
   "generators": [
     { "name": "Generator 1", "url": "https://campaign-comment-caddy.lovable.app/" },
     { "name": "Generator 2", "url": "" }
