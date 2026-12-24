@@ -650,6 +650,21 @@
             ]
           },
           {
+            "date": "24 Dec",
+            "title": "DOMIIA LIVELY AT LIVEHOUSE",
+            "note": "09:30 PM (UTC+7)",
+            "startTrend": "09:30 PM (UTC+7)",
+            "location": "Youtube & Tiktok : GMMTV",
+            "hastag": ["GMMTVLiveHouse", "DOMIIA"],
+            "keyword": "DOMIIA LIVELY AT LIVEHOUSE",
+            "for": ["DOMIIA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
+          {
             "date": "25 Dec",
             "title": "SANTA FRIEND OF LENSKART",
             "note": "08:30 AM (UTC+7)",
