@@ -764,6 +764,20 @@
       {
         "month": "January 2027",
         "items": [
+         {
+            "date": "01 Jan",
+            "title": "THE MALL LIFESTORE THE GREAT HAPPY NEW YEAR",
+            "note": "TBA",
+            "location": "The Mall Lifestore Bangkae",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["DOMIIA"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },
           { 
             "date": "06 Jan",
             "title": "SCARLET HEART ULLAVEE",
@@ -856,6 +870,20 @@
       {
         "month": "February 2027",
         "items": [
+         {
+           "date": "13 Feb",
+           "title": "MEET SANTA PONGSAPAK | LENSKART",
+           "note": "TBA",
+           "location": "LENSKART STORE, SINGAPORE",
+           "hastag": "TBA",
+           "keyword": "TBA",
+           "for": ["SANTA"],
+           "generators": [
+             { "name": "GEN 1", "url": "" },
+             { "name": "GEN 2", "url": "" },
+             { "name": "GEN 3", "url": "" }
+           ]
+          },
           { 
             "date": "27-28 Feb",
             "title": "ULLAVEE LOVE BEYOND TIME CONCERT",
