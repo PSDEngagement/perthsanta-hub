@@ -200,9 +200,9 @@
   "like": 200000,
   "likeDone": false,
   "comment": 10000,
-  "commentDone": false,
+  "commentDone": true,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://campaign-comment-caddy.lovable.app/" },
     { "name": "Generator 2", "url": "" }
@@ -212,7 +212,7 @@
   "id": "DhQlHEyo7cb",
   "date": "2026-12-23 ♡ 00:22 BKK",
   "handle": "@perthppe",
-  "title": "Perth 🖤🤏",
+  "title": "Perth NMNL 🖤🤏",
   "postUrl": "https://www.instagram.com/p/DhQlHEyo7cb/",
   "image": "images/Perthsabai.jpg",
   "like": 200000,
@@ -220,7 +220,7 @@
   "comment": 10000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://comment-quest-keeper.lovable.app/" },
     { "name": "Generator 2", "url": "" }
