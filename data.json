@@ -591,36 +591,6 @@
         "month": "December 2026",
         "items": [
           {
-            "date": "21 Dec",
-            "title": "PERTH ONE MILLION NOTSORRY",
-            "note": "08:30 AM (UTC+7)",
-            "startTrend": "08:30 AM (UTC+7)",
-            "location": "X (Twitter)",
-            "hastag": "SorryNotSorryPERTH1M",
-            "keyword": "PERTH ONE MILLION NOTSORRY",
-            "for": ["PERTH"],
-            "generators": [
-              { "name": "GEN 1", "url": "" },
-              { "name": "GEN 2", "url": "" },
-              { "name": "GEN 3", "url": "" }
-            ]
-          },
-          { 
-            "date": "23 Dec",
-            "title": "SCARLET HEART ULLAVEE",
-            "note": "08:30 PM (UTC+7)",
-            "startTrend": "08:30 PM (UTC+7)",
-            "location": "ONE D",
-            "hastag": "ScarletHeartUllaveeEP14",
-            "keyword": "PERTH KONGTAI ONCE ULLAVEE",
-            "for": ["PERTH"],
-            "generators": [
-             { "name": "GEN 1", "url": "" },
-             { "name": "GEN 2", "url": "" },
-             { "name": "GEN 3", "url": "" }
-            ]
-          },
-          {
             "date": "TBA",
             "title": "Grab Food x JASPER Exclusive Live",
             "note": "12:00 PM (UTC+7)",
@@ -683,7 +653,7 @@
             "date": "26 Dec",
             "title": "SF SCREENING AVENGERS DOOMSDAY",
             "note": "05:30 PM (UTC+7)",
-             "startTrend": "05:30 PM (UTC+7)",
+            "startTrend": "05:30 PM (UTC+7)",
             "location": "SF WORLD CINEMA",
             "hastag": ["#SFxPerthDomiia"],
             "keyword": "PERTH DOMIIA DOOMSDAY AT SF",
@@ -699,8 +669,8 @@
             "title": "FRIENDLY ME THE GLOW VERSE 2026",
             "note": "08:00 PM (UTC+7)",
             "location": "SIAM SQUARE BLOCK I",
-            "hastag": ["TBA"],
-            "keyword": "TBA",
+            "hastag": ["FriendlyMeTheGlowverse2026xDomiia"],
+            "keyword": "DOMIIA FLM GLAM PEARLVERSE",
             "for": ["DOMIIA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
