@@ -659,7 +659,7 @@
             "keyword": "PERTH DOMIIA DOOMSDAY AT SF",
             "for": ["PERTH", "DOMIIA"],
             "generators": [
-              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 1", "url": "https://psdtrendng.github.io/genPerthDomiia/" },
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
             ]
@@ -673,7 +673,7 @@
             "keyword": "DOMIIA FLM GLAM PEARLVERSE",
             "for": ["DOMIIA"],
             "generators": [
-              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 1", "url": "https://psdtrendng.github.io/genDomiiaFriendlyMe/" },
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
             ]
