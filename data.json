@@ -192,7 +192,7 @@
   "instagram": [
 {
   "id": "DhafHa7mayu",
-  "date": "2026-12-26 ♡ XX:XX BKK",
+  "date": "2026-12-26 ♡ 20:42 BKK",
   "handle": "@santa.pp",
   "title": "Santa Friendly Me",
   "postUrl": "https://www.instagram.com/p/DhafHa7mayu/",
@@ -216,9 +216,9 @@
   "postUrl": "https://www.instagram.com/p/DhX3E0WGYFd/",
   "image": "images/santachristmas.jpg",
   "like": 200000,
-  "likeDone": false,
+  "likeDone": true,
   "comment": 10000,
-  "commentDone": false,
+  "commentDone": true,
   "share": 1000000,
   "shareDone": false,
   "generators": [
