@@ -683,9 +683,10 @@
             "date": "26 Dec",
             "title": "SF SCREENING AVENGERS DOOMSDAY",
             "note": "05:30 PM (UTC+7)",
+             "startTrend": "05:30 PM (UTC+7)",
             "location": "SF WORLD CINEMA",
-            "hastag": ["TBA"],
-            "keyword": "TBA",
+            "hastag": ["#SFxPerthDomiia"],
+            "keyword": "PERTH DOMIIA DOOMSDAY AT SF",
             "for": ["PERTH", "DOMIIA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
