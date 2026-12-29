@@ -236,7 +236,7 @@
   "like": 200000,
   "likeDone": false,
   "comment": 10000,
-  "commentDone": true,
+  "commentDone": false,
   "share": 1000000,
   "shareDone": true,
   "generators": [
@@ -272,7 +272,7 @@
   "like": 200000,
   "likeDone": false,
   "comment": 25000,
-  "commentDone": false,
+  "commentDone": true,
   "share": 1000000,
   "shareDone": true,
   "generators": [
