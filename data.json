@@ -586,9 +586,10 @@
             "date": "29 Dec",
             "title": "SF SCREENING AVENGERS DOOMSDAY",
             "note": "05:30 PM (UTC+7)",
+            "start Trend": 08:15 PM (UTC+7),
             "location": "SF WORLD CINEMA",
-            "hastag": ["TBA"],
-            "keyword": "TBA",
+            "hastag": ["SFXJASPER", "SFxFlarey"],
+            "keyword": "JASPER FLAREY AVENGERS",
             "for": ["SANTA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
@@ -672,6 +673,20 @@
              { "name": "GEN 3", "url": "" }
             ]
           },
+          {
+            "date": "07 Jan",
+            "title": "OPPO RENO17 SERIES LAUNCH EVENT",
+            "note": "05:00 PM (UTC+7)",
+            "location": "LIVE: OPPO Thailand's Facebook, TikTok & YouTube",
+            "hastag": "TBA",
+            "keyword": "TBA",
+            "for": ["PSD"],
+            "generators": [
+              { "name": "GEN 1", "url": "" },
+              { "name": "GEN 2", "url": "" },
+              { "name": "GEN 3", "url": "" }
+            ]
+          },   
           { 
             "date": "07 Jan",
             "title": "SCARLET HEART ULLAVEE",
