@@ -680,7 +680,7 @@
             "location": "LIVE: OPPO Thailand's Facebook, TikTok & YouTube",
             "hastag": "TBA",
             "keyword": "TBA",
-            "for": ["PSD"],
+            "for": "PSD",
             "generators": [
               { "name": "GEN 1", "url": "" },
               { "name": "GEN 2", "url": "" },
