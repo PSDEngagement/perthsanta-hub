@@ -670,9 +670,10 @@
             "date": "01 Jan",
             "title": "COUNTDOWN PARTY 2027",
             "note": "00:10 AM (UTC+7)",
+            "startTrend": "23:30 PM (UTC+7)",
             "location": "SIAM SQUARE",
-            "hastag": "TBA",
-            "keyword": "TBA",
+            "hastag": "#AISSIAMxPerthSanta",
+            "keyword": "PERTHSANTA COUNTDOWN AT SIAM",
             "for": ["PERTH", "SANTA"],
             "generators": [
               { "name": "GEN 1", "url": "" },
