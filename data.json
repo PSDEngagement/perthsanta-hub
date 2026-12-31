@@ -660,16 +660,12 @@
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
             ]
-          }
-        ]
-      },
-      {
-        "month": "January 2027",
-        "items": [
-         {
-            "date": "01 Jan",
+          },
+           {
+            "date": "31 Dec",
             "title": "COUNTDOWN PARTY 2027",
-            "note": "00:10 AM (UTC+7)",
+            "note": "00:10 AM (UTC+7) 01 Jan",
+            "startTrend": 11:30 PM (UTC+7),
             "location": "SIAM SQUARE",
             "hastag": "#AISSIAMxPerthSanta",
             "keyword": "PERTHSANTA COUNTDOWN AT SIAM",
@@ -679,7 +675,12 @@
               { "name": "GEN 2", "url": "" },
               { "name": "GEN 3", "url": "" }
             ]
-          },   
+          }
+        ]
+      },
+      {
+        "month": "January 2027",
+        "items": [ 
           {
             "date": "01 Jan",
             "title": "THE MALL LIFESTORE THE GREAT HAPPY NEW YEAR",
