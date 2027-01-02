@@ -216,11 +216,11 @@
   "postUrl": "https://www.instagram.com/p/DhoHbJJo2tV/",
   "image": "images/Hpny.JPG",
   "like": 300000,
-  "likeDone": false,
+  "likeDone": true,
   "comment": 10000,
   "commentDone": false,
   "share": 1000000,
-  "shareDone": false,
+  "shareDone": true,
   "generators": [
     { "name": "Generator 1", "url": "https://shuffled-comment-studio.lovable.app/" },
     { "name": "Generator 2", "url": "" }
